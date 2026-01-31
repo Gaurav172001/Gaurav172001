@@ -1,6 +1,6 @@
 # 🚀 Backend Engineer | Golang | Microservices
 
-Hi 👋 I’m **Gaurav Thanua**, a backend engineer with **3+ years of experience** building scalable, production-grade systems using **Golang**. I work end-to-end — from system design to deployment and production debugging.
+Hi 👋 I’m **Gaurav Kumar**, a backend engineer with **3+ years of experience** building scalable, production-grade systems using **Golang**. I work end-to-end — from system design to deployment and production debugging.
 
 ---
 
